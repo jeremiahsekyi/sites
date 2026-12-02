@@ -161,6 +161,6 @@ export default function Home() {
           </Link>
         </div>
       </section>
-    <div className="mx-auto max-w-7xl px-5 py-10"><Link href="/proof-of-work" className="mr-8 border-b border-current pb-2 font-bold">Proof of Work →</Link><Link href="/executive-communication-coaching" className="border-b border-current pb-2 font-bold">Executive Communication Coaching →</Link></div></main>
+    <nav aria-label="Explore our work" className="mx-auto flex max-w-7xl flex-col items-start gap-3 px-5 py-10 sm:flex-row sm:flex-wrap sm:gap-x-8"><Link href="/proof-of-work" className="border-b border-current py-2.5 font-bold">Proof of Work →</Link><Link href="/executive-communication-coaching" className="border-b border-current py-2.5 font-bold">Executive Communication Coaching →</Link></nav></main>
   );
 }
