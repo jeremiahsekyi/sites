@@ -160,3 +160,10 @@ a, button { transition-property: color, background-color, border-color, opacity,
   .cinematic-story-strip { display: none; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .marquee-track { animation: none; transform: none; } *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; } }
+
+@media (max-width: 359px) {
+  main :is(h1, h2).display:is(.text-5xl, .text-6xl, .cinematic-heading) {
+    font-size: min(2.5rem, 12vw);
+    overflow-wrap: anywhere;
+  }
+}
